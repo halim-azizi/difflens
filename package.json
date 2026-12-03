@@ -1,0 +1,23 @@
+{
+  "name": "difflens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Free, privacy-first, offline-capable side-by-side & unified Text, Code, and JSON Diff Checker running 100% locally in your browser.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:gh-pages": "tsc --noEmit && vite build --base=/difflens/",
+    "preview": "vite preview --host 127.0.0.1 --port 4175",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "diff": "^9.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
